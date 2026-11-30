@@ -21,6 +21,20 @@ O site reúne minha trajetória, as tecnologias com as quais trabalho e pequenos
 
 O frontend do portfólio é estático. O assistente utiliza um serviço separado em Cloudflare Workers. Os laboratórios em Python podem ser executados localmente; as páginas demonstrativas em HTML funcionam no navegador e não substituem seus respectivos backends.
 
+## Aplicação publicada: Amigo em Segredo
+
+[Conhecer o site](https://amigo-em-segredo-cleve.artful-bean-0130.chatgpt.site) · [Ver no portfólio](https://clever-moreira.github.io/#amigo-em-segredo)
+
+Aplicação de amigo oculto com interface em React e TypeScript, backend em Cloudflare Workers e persistência em D1. O projeto reúne:
+
+- Acesso administrativo autenticado e gestão de eventos e participantes.
+- Sorteio aleatório sem autoatribuição, com um destinatário por participante.
+- Restrições por família/grupo e entre pares de participantes, com identificação de combinações impossíveis.
+- Consulta privada do resultado por chave individual, sem necessidade de CPF.
+- Convites por WhatsApp com número e mensagem preenchidos; o organizador confirma o envio, sem API paga de mensagens.
+
+O link abre a aplicação publicada. A administração exige autorização do organizador; a consulta do resultado exige uma chave válida. O site é hospedado separadamente do GitHub Pages. Este repositório apresenta o projeto no portfólio, sem conter o backend ou dados dos participantes.
+
 ## Laboratórios
 
 | Projeto | Tema central | Implementação |
